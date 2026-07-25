@@ -1,0 +1,7 @@
+# 构建工具(darklua 二进制)
+.tools/
+# 上游只读快照
+_ref/
+# 系统
+Thumbs.db
+.DS_Store
