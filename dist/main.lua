@@ -2486,6 +2486,7 @@ return[[
         "concurrently": "^9.2.0"
     }
 }
+
 ]]end function a.m()
 
 local aa,
@@ -8753,6 +8754,7 @@ end
 ap.Value=aB.Original
 end
 aw()
+if not ap.Multi then as:Close()end
 end)
 elseif ar=="Menu"then
 if not aB.Locked then
